@@ -1,0 +1,36 @@
+/* Make body take full height and center content */
+body {
+    margin: 0;
+    height: 100vh; 
+    display: flex;
+    justify-content: center;     
+    align-items: center;         
+    background-color: #f4f6f9;   
+    font-family: Arial, sans-serif;
+}
+
+/* Card box */
+.card {
+    background: white;
+    padding: 40px 60px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+/* Links styling */
+.card a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.card a:hover {
+    background-color: #2563eb;
+}
